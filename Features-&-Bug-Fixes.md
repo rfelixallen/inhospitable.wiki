@@ -1,6 +1,5 @@
 I haven't been good at keeping track of the features I'm working on, or even working with branches and pull requests. I just finished work on my first branch about persistance, and merged it back into Master. I've moved the feature/fixes section out of the readme and into the wiki. I'm hoping to keep better track here.
 
-TODO
 Features
 * Play test distance between bunkers and starvation
 * Ability to turn off beacons
