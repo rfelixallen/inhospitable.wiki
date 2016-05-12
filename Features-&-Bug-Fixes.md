@@ -20,3 +20,5 @@ Bugs
 * Adjust amount and placement of food/meds in a bunker
 * Fix border on viewport window
 * Dead monsters comes back as 'M' until the first move, and then change to 'X'
+* Time will flash current HP
+* Deactivated beacons disappear on reload
