@@ -9,6 +9,7 @@ Features
 * Explore different windows for inventory, dialogue, logs, etc
 * Put this in a Rails server to work on a website
 * Add Colors
+* General code refactoring
 * _Ability to save and load (Completed 5/11/16 https://github.com/rfelixallen/inhospitable/pull/1)_
 * _Ability to turn off beacons (Complete 5/12/16 https://github.com/rfelixallen/inhospitable/pull/2)_
 * _Add a clock to keep track of time (Complete 5/12/16 https://github.com/rfelixallen/inhospitable/pull/2)_
