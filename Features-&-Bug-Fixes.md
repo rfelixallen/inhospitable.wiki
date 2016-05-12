@@ -2,22 +2,20 @@ I haven't been good at keeping track of the features I'm working on, or even wor
 
 Features
 * Play test distance between bunkers and starvation
-* Ability to turn off beacons
-* Add a clock to keep track of time
 * Add temperature that changes during day and night
 * Add z-levels
-* Replace blank trail with quotes and colons for footprints
-* Add snow to cover tracks
 * End of the game (death or win) go back to main menu
 * Explore weapons and armor
 * Explore different windows for inventory, dialogue, logs, etc
 * Put this in a Rails server to work on a website
 * Add Colors
 * _Ability to save and load (Completed 5/11/16 https://github.com/rfelixallen/inhospitable/pull/1)_
+* _Ability to turn off beacons (Complete 5/12/16 https://github.com/rfelixallen/inhospitable/pull/2)_
+* _Add a clock to keep track of time (Complete 5/12/16 https://github.com/rfelixallen/inhospitable/pull/2)_
+* _Replace blank trail with quotes and colons for footprints (Complete 5/12/16 https://github.com/rfelixallen/inhospitable/pull/2)_
+* _Add snow to cover tracks (Complete 5/12/16 https://github.com/rfelixallen/inhospitable/pull/2)_
 
-
-
-Fixes
+Bugs
 * Fix screen flashes
 * Adjust amount and placement of food/meds in a bunker
 * Fix border on viewport window
